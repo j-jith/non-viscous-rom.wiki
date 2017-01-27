@@ -1,6 +1,3 @@
-Determination of Rayleigh damping parameters
-============================================
-
 Damping ratio :math:`\zeta_i` of the resonance frequency :math:`\omega_i` is
 related to the Rayleigh damping parameters, :math:`\alpha` and :math:`\beta`, as
 
