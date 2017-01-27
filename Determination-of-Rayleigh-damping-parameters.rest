@@ -4,6 +4,7 @@ related to the Rayleigh damping parameters, :math:`\alpha` and :math:`\beta`, as
 .. math::
 
     2 \zeta_i \omega_i = \alpha + \beta \omega^2_i
+
     \zeta_i  = \frac{1}{2 \omega_i} \alpha + \frac{\omega_i}{2} \beta.
 
 If :math:`n` resonance frequencies are considered, the above relation can be
@@ -18,15 +19,18 @@ where :math:`\zeta` is the vector of all damping ratios, and
 .. math::
 
     A_{i0} = \frac{1}{2 \omega_i}
+
     A_{i1} = \frac{\omega_i}{2}
+
     r = [ \alpha, \beta ]^T
 
 Then, the Rayleigh parameters :math:`r` can be obtained by
 
 .. math::
 
-    r &= (A^T A)^{-1} A^T \zeta \\
-      &= A^+ \zeta.
+    r = (A^T A)^{-1} A^T \zeta
+
+      = A^+ \zeta.
 
 Here, :math:`A^+` is the pseudo-inverse of :math:`A`. The python code for
 determining the Rayleigh parameters is given below.
