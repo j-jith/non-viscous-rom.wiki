@@ -1,0 +1,33 @@
+Often touted to be the most physically realistic non-viscous damping
+model [cremer:1973]_, the exponential damping model was introduced by
+Biot [biot:1995]_ and is given by the following expression:
+
+.. math::
+
+   \mathbf G(s) = \sum_{i=1}^n \frac{\mu_i}{\mu_i + s} \mathbf C_i.
+
+Here, :math:`\mu_i` are called the relaxation parameters and
+:math:`\mathbf C_i` are the corresponding damping coefficient
+matrices.
+
+For the sake of simplicity, in the present study, we restrict
+ourselves to the case of :math:`i=1` relaxation parameters. Then, the
+equation of mation can be written as
+
+.. math::
+
+    s^2 \mathbf{Mx} + s \mathbf G(s) \mathbf x + \mathbf{Kx} = \mathbf f
+
+    s^2 \mathbf{Mx} + s \frac{\mu}{\mu + s} \mathbf{Cx} + \mathbf{Kx} = \mathbf f.
+
+    
+
+References
+----------
+.. [biot:1995] M.A. Biot, Variational principles in irreversible
+               thermodynamics with application to viscoelasticity,
+               Physical Review 97 (1995) 1463–1469.
+	    
+.. [cremer:1973] L. Cremer, M. Heckl, Structure-Borne Sound, 2nd
+                 Edition, Springer, Berlin, 1973 (translated by
+                 E.E. Ungar).
