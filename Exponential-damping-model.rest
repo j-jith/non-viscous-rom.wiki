@@ -12,7 +12,7 @@ matrices.
 
 For the sake of simplicity, in the present study, we restrict
 ourselves to the case of :math:`i=1` relaxation parameters. Then, the
-equation of mation can be written as
+equation of motion can be written as
 
 .. math::
 
