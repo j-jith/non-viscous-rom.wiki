@@ -20,14 +20,55 @@ equation of motion can be written as
 
     s^2 \mathbf{Mx} + s \frac{\mu}{\mu + s} \mathbf{Cx} + \mathbf{Kx} = \mathbf f.
 
-    
+
+Non-viscosity index
+-------------------
+
+To determine the extent of non-viscosity, we utilise an index based on
+the Laplace transform of the non-viscous damping matrix presented in
+[adhikari:2003]_. The index is given by
+
+.. math::
+
+   \gamma = \frac{|| \mathbf I - \mathbf G(0)^{-1} \mathbf G(1) ||}{T_{min}},
+
+where :math:`\mathbf G(s)` is the damping matrix, :math:`T_{min}` is the
+minimum time-period of the dynamical system, and :math:`|| \ \cdot \
+||` represents the 2-norm of a matrix (the 2-norm of matrix :math:`\mathbf A`
+is the largest eigenvalue of :math:`\mathbf A^H \mathbf A`).
+
+When the damping matrix is given by :math:`\mathbf G(s) = g(s) \mathbf C`, the index becomes
+
+.. math::
+
+   \gamma = \frac{1 - g(1)/g(0)}{T_{min}}.
+
+For :math:`g(s) = \mu/(\mu+s)`, the index is simply
+
+.. math::
+
+   \gamma = \frac{1}{(\mu + 1) T_{min}}.
+
+If we consider a highest frequency :math:`f_{max} = 826.056` Hz (:math:`T_{min} =
+0.0012` s), and want to obtain a non-viscosity index of 1, the value
+of :math:`\mu` should be
+
+.. math::
+
+   \mu = \frac{1}{\gamma T_{min}} - 1 = \frac{f_{max}}{\gamma} - 1 = 825.056 \text{s}^{-1}
+
 
 References
 ----------
 .. [biot:1995] M.A. Biot, Variational principles in irreversible
                thermodynamics with application to viscoelasticity,
-               Physical Review 97 (1995) 1463–1469.
+               Physical Review 97 (1995) 1463–1469
 	    
 .. [cremer:1973] L. Cremer, M. Heckl, Structure-Borne Sound, 2nd
                  Edition, Springer, Berlin, 1973 (translated by
-                 E.E. Ungar).
+                 E.E. Ungar)
+
+.. [adhikari:2003] S. Adhikari, J. Woodhouse, Quantification of
+                   non-viscous damping in discrete linear systems,
+                   Journal of Sound and Vibration, Volume 260, Issue
+                   3, 20 February 2003, Pages 499-518
